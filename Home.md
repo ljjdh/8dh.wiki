@@ -11,6 +11,6 @@
 * 性福导航：[http://www.xfdh.xyz](http://www.xfdh.xyz)
 * 日个鸡导航：[http://www.rgjdh1.xyz](http://www.rgjdh1.xyz)
 
-* 邮箱找回：如果以上地址均不可用，请发邮件到expxke@gmail.com索取最新地址。
+邮箱找回：如果以上地址均不可用，请发邮件到expxke@gmail.com索取最新地址。
 
 2019年8月1日
