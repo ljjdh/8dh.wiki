@@ -5,7 +5,7 @@
 * 撸叽叽导航：[http://www.ljjhh1.xyz](http://www.ljjhh1.xyz) 
 * 小萝莉导航：[http://www.xlldh.xyz](http://www.xlldh.xyz)
 * 东京热导航：[http://www.djrdh.xyz](http://www.djrdh.xyz)
-* 吊炸天导航：[http:// www.dztdh1.xyz](http:// www.dztdh1.xyz)
+* 吊炸天导航：[http://www.dztdh1.xyz](http:// www.dztdh1.xyz)
 * 抖阴导航：[http://www.dydh2.xyz](http://www.dydh2.xyz)
 * 约炮导航：[http://www.ypdh.xyz](http://www.ypdh.xyz)
 * 性福导航：[http://www.xfdh.xyz](http://www.xfdh.xyz)
